@@ -26,6 +26,8 @@ gym-tracker/
 
 ## Быстрый старт и деплой на GitHub Pages
 
+Перед первым деплоем администратор репозитория должен открыть **Settings → Pages → Build and deployment → Source** и выбрать **GitHub Actions**. Обычный `GITHUB_TOKEN` не может включить Pages автоматически.
+
 ```bash
 git init
 git add .
@@ -35,7 +37,7 @@ git remote add origin https://github.com/lopushen/gym-tracker.git
 git push -u origin main
 ```
 
-После пуша откройте на GitHub: **Settings → Pages → Build and deployment → Source → GitHub Actions**.
+Если первый деплой завершился ошибкой до настройки Pages, после выбора источника повторно запустите workflow в **Actions → CI/CD Gym Tracker → Run workflow**, выбрав ветку `main`. Для уже завершённого запуска также можно выбрать **Re-run all jobs**.
 
 ## Как добавлять новые профили и программы
 
