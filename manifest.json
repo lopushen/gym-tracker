@@ -1,0 +1,10 @@
+{
+  "name": "Gym Tracker — lopushen",
+  "short_name": "Gym Tracker",
+  "description": "Мобильный трекер тренировок (Верх / Низ / Fullbody) с таймером отдыха и сохранением весов",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "orientation": "portrait"
+}

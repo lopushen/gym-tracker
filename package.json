@@ -1,0 +1,13 @@
+{
+  "name": "gym-tracker",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Mobile-first workout tracker with GitHub Pages CI/CD",
+  "scripts": {
+    "check": "node --check src/js/app.js && node --check src/js/data/programs.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lopushen/gym-tracker.git"
+  }
+}
